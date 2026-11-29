@@ -1,0 +1,40 @@
+:root {
+  --font-body: "Times New Roman", Times, serif;
+  --font-size-control: 16px;
+  --font-size-display: 4rem;
+  --font-weight-display: 700;
+
+  --color-ink: #000;
+  --color-muted-ink: #333;
+  --color-inverse: #fff;
+  --color-border: #ddd;
+  --color-border-strong: #ccc;
+
+  --surface-paper: #fff;
+  --surface-subtle: #f8f9fa;
+  --surface-inverse: #333;
+  --surface-overlay-dark: rgba(1, 1, 15, 0.7);
+  --surface-overlay-light: rgba(255, 255, 255, 0.9);
+  --surface-action: #54585c;
+  --surface-action-hover: #6b7179;
+  --shadow-action: 0 4px 8px rgba(0, 0, 0, 0.1);
+  --shadow-action-hover: 0 6px 12px rgba(0, 0, 0, 0.15);
+  --shadow-action-active: 0 3px 6px rgba(0, 0, 0, 0.12);
+
+  --space-1: 8px;
+  --space-2: 10px;
+  --space-3: 12px;
+  --space-4: 15px;
+  --space-5: 16px;
+  --space-6: 20px;
+  --space-7: 24px;
+
+  --radius-panel: 10px;
+  --radius-hero: 25px;
+  --radius-action: 30px;
+
+  --duration-transition: 300ms;
+  --duration-typing: 3s;
+  --duration-caret: 500ms;
+  --ease-transition: ease-in-out;
+}

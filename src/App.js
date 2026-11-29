@@ -12,6 +12,8 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import { useColorMode } from '@chakra-ui/react';
 
+const mobileBreakpoint = 768;
+
 const theme = extendTheme({
     styles: {
         global: {
@@ -46,7 +48,7 @@ function App() {
 const ConditionalSidebar = () => {
     const [showSidebar, setShowSidebar] = useState(false);
     const [showButton, setShowButton] = useState(false);
-    const [isMobile, setIsMobile] = useState(window.innerWidth < 768);
+    const [isMobile, setIsMobile] = useState(window.innerWidth < mobileBreakpoint);
     const sidebarRef = useRef(null);
     const headerRef = useRef(null);
 
@@ -54,7 +56,7 @@ const ConditionalSidebar = () => {
 
     useEffect(() => {
         const updateSize = () => {
-            const mobile = window.innerWidth < 768;
+            const mobile = window.innerWidth < mobileBreakpoint;
             setIsMobile(mobile);
             setShowSidebar(!mobile);
         };
@@ -124,7 +126,7 @@ const Sidebar = ({ visible }) => {
             alignItems="center"
             py={2}
             borderRadius="0 10px 10px 0"
-            transition="left 0.3s ease-in-out, opacity 0.3s ease-in-out"
+            transition="left var(--duration-transition) var(--ease-transition), opacity var(--duration-transition) var(--ease-transition)"
             opacity={visible ? 0.75 : 0}
         >
             <VStack spacing={4} mt={8}>
