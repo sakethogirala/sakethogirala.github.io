@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import { ChakraProvider, extendTheme } from '@chakra-ui/react';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Header from './components/Header';
@@ -10,6 +10,7 @@ import Projects from './components/Projects';
 import Resume from './components/Resume';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import './motion.css';
 
 const theme = extendTheme({
     styles: {
@@ -25,10 +26,27 @@ const theme = extendTheme({
 });
 
 function App() {
+    const mainRef = useRef(null);
+
+    useEffect(() => {
+        if (!('IntersectionObserver' in window)) return;
+
+        const observer = new IntersectionObserver(entries => {
+            for (const { isIntersecting, target } of entries) {
+                if (!isIntersecting) continue;
+                target.classList.add('section-revealed');
+                observer.unobserve(target);
+            }
+        }, { threshold: 0.05 });
+
+        mainRef.current.querySelectorAll('section > h2:first-child').forEach(heading => observer.observe(heading));
+        return () => observer.disconnect();
+    }, []);
+
     return (
         <ChakraProvider theme={theme}>
             <SiteNavigation />
-            <main id="site-content">
+            <main id="site-content" ref={mainRef}>
                 <Header />
                 <About />
                 <Classes />

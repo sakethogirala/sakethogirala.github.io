@@ -1,0 +1,85 @@
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.sky-toggle {
+  min-height: 44px;
+  padding: var(--space-2) var(--space-4);
+  color: var(--shell-ink);
+  border: 1px solid currentColor;
+  border-radius: var(--radius-action);
+}
+
+.sky-toggle[aria-pressed="true"] {
+  background: var(--shell-ink);
+  color: var(--shell-paper);
+}
+
+.hero-art {
+  position: relative;
+  max-width: 100%;
+  isolation: isolate;
+}
+
+.hero-art[data-night-sky="true"]::after {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  content: "";
+  border-radius: var(--radius-hero);
+  background:
+    radial-gradient(circle at 15% 25%, white 0 1px, transparent 2px),
+    radial-gradient(circle at 87% 32%, white 0 1px, transparent 2px),
+    radial-gradient(circle at 77% 83%, white 0 1px, transparent 2px),
+    radial-gradient(circle at 26% 81%, white 0 1px, transparent 2px),
+    linear-gradient(145deg, rgba(11, 22, 67, 0.6), transparent 80%);
+}
+
+.project-card:focus-within video {
+  outline: 2px solid var(--project-muted);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .project-card:hover video {
+    outline: 2px solid var(--project-muted);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .section-revealed {
+    animation: section-reveal var(--duration-transition) var(--ease-transition);
+  }
+
+  .hero-art[data-night-sky="true"]::after {
+    animation: sky-appear var(--duration-transition) var(--ease-transition);
+  }
+
+  .project-card video {
+    transition: outline-offset var(--duration-transition) var(--ease-transition);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .btn.btn-primary,
+  .btn.btn-primary:is(:hover, :focus, :active) {
+    transition: none;
+    transform: none;
+  }
+}
+
+@keyframes section-reveal {
+  from { transform: translateY(var(--space-1)); }
+}
+
+@keyframes sky-appear {
+  from { opacity: 0; }
+}
