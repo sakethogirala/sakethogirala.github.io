@@ -1,14 +1,14 @@
 import React from 'react';
-import profilePic from '../assets/profile.jpg';
+import { profile } from '../data/profile';
 
 function Header() {
     return (
         <header className="bg-gradient text-white d-flex justify-content-center align-items-center vh-100 text-center">
             <div id="header">
-                <img src={profilePic} alt="Saketh Ogirala" className="rounded-circle mb-4" width="300" />
+                <img src={profile.portrait} alt={profile.name} className="rounded-circle mb-4" width="300" />
                 <div className="name-box">
-                    <h1 className="typing-effect">Saketh Ogirala</h1>
-                    <p id="occupation" className="h2 font-weight-semibold">Junior at The University of Michigan</p>
+                    <h1 className="typing-effect">{profile.name}</h1>
+                    <p id="occupation" className="h2 font-weight-semibold">{profile.headline}</p>
                     <div className="mt-4">
                         <a href="#about" className="btn btn-primary m-2">Learn More</a>
                         <a href="#classes" className="btn btn-primary m-2">Classes Taken</a>
