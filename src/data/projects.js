@@ -1,79 +1,75 @@
 import asteroidVideo from '../assets/Asteroid.mp4';
 import searchEngineVideo from '../assets/search.mp4';
 
+export const projectCategories = [
+    { id: 'software', label: 'Software' },
+    { id: 'mobile', label: 'Mobile' },
+    { id: 'ai-ml', label: 'AI / ML' },
+    { id: 'experiments', label: 'Experiments' },
+];
+
+export const featuredProjectId = 'search-engine';
+
 export const projects = [
     {
-        id: "personal-website",
-        title: "Personal Website",
-        details: [
-            "Created a robust, responsive personal website using React and Chakra UI, which showcases a portfolio of projects, resume, and contact information. The website features dynamic content, including interactive tabs and embedded media such as videos, demonstrating a high level of user engagement.",
-            "Integrated modern web development technologies including HTML5, CSS3, and JavaScript, ensuring high performance and cross-browser compatibility. Employed React Hooks for state management and optimized React components for faster rendering and improved user experience.",
-            "Utilized CSS Flexbox and Grid systems to create a fluid and adaptable layout that responds smoothly to different screen sizes. This approach ensures that the website offers an optimal viewing experience across all devices, from desktops to smartphones.",
-            {
-                text: "",
-                link: {
-                    href: "#contact",
-                    label: "Let me know what you think!"
-                }
-            }
-        ]
+        id: 'personal-website',
+        title: 'Personal Website',
+        categories: ['software'],
+        context: 'A single place to explore my projects, résumé, and contact information.',
+        role: 'Designed and built the portfolio.',
+        stack: ['React', 'Chakra UI', 'JavaScript', 'CSS'],
+        outcome: 'Built a responsive site with embedded project demos and direct links to my work.',
+        details: 'The layout uses Flexbox and Grid to adapt from phones to desktops.',
+        links: [{ href: '#contact', label: 'Share feedback' }],
     },
     {
-        id: "asteroid-game",
-        title: "Asteroid Game",
-        video: asteroidVideo,
-        details: [
-            "Pioneered the creation of an engaging \"Asteroids\" game, written in JavaScript and jQuery, featuring a compatible UI with cross-browser compatibility, successfully functioning on the latest version of Google Chrome.",
-            "Devised game logic for random asteroid generation with varying speeds (1x, 3x, and 5x) and spawn rates (1000 ms for easy to 600 ms for hard level), enhancing difficulty and user engagement across multiple levels.",
-            "Programmed a real-time scoreboard that updated every 500 ms, incorporating a scoring system rewarding players' survival skills and strategic maneuvering, with scores increasing by 40 points for every half-second survived.",
-            "Incorporating algorithms that accurately determine the intersections between player-controlled spacecraft and randomly generated asteroids, the game provides a dynamically challenging environment that tests and improves player reaction times and strategic planning."
-        ]
+        id: 'asteroid-game',
+        title: 'Asteroid Game',
+        categories: ['software', 'experiments'],
+        context: 'A browser game where players steer a spacecraft through incoming asteroids.',
+        role: 'Built the gameplay, collision detection, and scoring.',
+        stack: ['JavaScript', 'jQuery'],
+        outcome: 'Implemented difficulty levels with different spawn rates and a scoreboard based on survival time.',
+        details: 'Asteroids spawn at random and move at one of three speeds. The player earns 40 points for every half-second they survive.',
+        media: { src: asteroidVideo, label: 'Asteroid Game gameplay', description: 'Gameplay demo of the spacecraft avoiding asteroids.' },
     },
     {
-        id: "search-engine",
-        title: "Search Engine",
-        video: searchEngineVideo,
-        details: [
-            "Constructed a robust search engine application utilizing modern web technologies, integrating JavaScript frameworks for dynamic client-side interactions, HTML5 for semantic structuring, and CSS3 for responsive and visually appealing design.",
-            "Designed and optimized sophisticated algorithms for indexing and querying extensive datasets, ensuring rapid and accurate search results. Leveraged SQL for managing indexed data, facilitating efficient storage, retrieval, and manipulation of large volumes of data.",
-            "Created a RESTful API using Flask to handle search queries, document indexing, and result retrieval. Demonstrated proficiency in API development and documentation, ensuring secure, scalable, and maintainable backend services to support the search functionality.",
-            "Utilized advanced data structures and query optimization techniques to enhance the performance and scalability of the search engine. Conducted comprehensive testing to validate the accuracy, reliability, and efficiency of search results, ensuring a seamless user experience even with large datasets."
-        ]
+        id: 'search-engine',
+        title: 'Search Engine',
+        categories: ['software'],
+        context: 'A web application for indexing documents and retrieving them through search.',
+        role: 'Built indexing and query logic, the web interface, and the backend API.',
+        stack: ['Flask', 'SQL', 'JavaScript', 'HTML', 'CSS'],
+        outcome: 'Delivered a searchable index and a REST API for submitting documents and retrieving results.',
+        details: 'SQL stores the indexed data. The Flask API exposes indexing and query operations, and the browser interface displays the results.',
+        media: { src: searchEngineVideo, label: 'Search Engine demonstration', description: 'Demo of submitting a query and viewing search results.' },
     },
     {
-        id: "hand-gestures",
-        title: "Shortcutted Hand Gestures",
-        details: [
-            "Project Objective: Develop a computer vision system that recognizes and interprets shortcutted hand gestures, allowing users to interact with devices or software through intuitive gestures. The system aims to enhance user interfaces by providing a more natural and efficient way to navigate and perform common tasks.",
-            "Utilize state-of-the-art deep learning models, such as convolutional neural networks (CNNs) or recurrent neural networks (RNNs), combined with image processing techniques. The system will be developed using libraries such as TensorFlow, PyTorch, or OpenCV for real-time gesture recognition.",
-            "Compile a comprehensive dataset of hand gestures, custom-captured images and videos in diverse environments. Train the model to recognize a set of predefined gestures that correspond to specific commands or shortcuts.",
-            "Implement the gesture recognition system to work in real-time with high accuracy and low latency on various devices, such as computers, smartphones, or AR/VR systems. Extensive testing will be conducted to ensure the system is robust against different backgrounds, lighting conditions, and user variations."
-        ]
+        id: 'hand-gestures',
+        title: 'Shortcutted Hand Gestures',
+        categories: ['ai-ml', 'experiments'],
+        context: 'A computer vision project concept for triggering software shortcuts with hand gestures.',
+        details: 'The proposed work includes collecting gesture samples across different environments and testing recognition under varied lighting and backgrounds.',
     },
     {
-        id: "instagram-clone",
-        title: "Instagram Clone",
-        details: [
-            "Engineered a full-stack application replicating key features of Instagram, leveraging React for the front-end to create a dynamic and responsive user interface. Utilized AJAX to facilitate seamless communication between the client and server, ensuring real-time updates for user interactions, such as posting, commenting, and liking within the application.",
-            "Designed a RESTful API using Flask to handle user authentication, profile management, and post interactions. Implemented a SQLite database to store user information, posts, comments, and likes, ensuring data integrity and efficient retrieval.",
-            "Designed and optimized the application’s data flow and state management using React’s component-based architecture. This approach not only enhanced the modularity and maintainability of the codebase but also improved the overall performance and responsiveness of the application, ensuring a fluid user experience.",
-            "Integrated jQuery to handle intricate DOM manipulations and AJAX requests, enhancing the application's ability to provide real-time feedback and updates without requiring full page reloads. This integration significantly improved user engagement by delivering a seamless and interactive browsing experience akin to the actual Instagram platform"
-        ]
+        id: 'instagram-clone',
+        title: 'Instagram Clone',
+        categories: ['software'],
+        context: 'A full-stack photo-sharing project that explores core social interactions.',
+        role: 'Built the React interface, Flask API, and SQLite data layer.',
+        stack: ['React', 'Flask', 'SQLite', 'jQuery'],
+        outcome: 'Implemented authentication, profiles, posts, comments, and likes.',
+        details: 'The interface uses AJAX to update post interactions without a full page reload.',
     },
     {
-        id: "schedule-smart",
-        title: "ScheduleSmart",
-        details: [
-            "Developed a comprehensive scheduling application designed to streamline and optimize the process of organizing and managing events, tasks, and appointments. The application aims to enhance productivity and efficiency by providing a user-friendly interface for creating, tracking, and modifying schedules.",
-            "Leveraged SwiftUI to build a visually appealing and highly responsive user interface, focusing on an intuitive design that allows users to easily navigate between different scheduling options. The use of SwiftUI ensured that the application was both lightweight and performant across various iOS devices. ",
-            "Implemented seamless integration with Apple Calendar through EventKit, enabling real-time synchronization of events and appointments. This integration allows users to view and manage their schedules directly within the app, with the flexibility to switch between Day, Week, and Month views, ensuring a comprehensive and user-friendly experience.",
-            {
-                text: "Designed and developed ScheduleSmart, an AI-driven application created for the TikTok Hackathon. Check it out ",
-                link: {
-                    href: "https://devpost.com/software/schedulesmart",
-                    label: "here!"
-                }
-            }
-        ]
-    }
+        id: 'schedule-smart',
+        title: 'ScheduleSmart',
+        categories: ['mobile', 'ai-ml'],
+        context: 'An iOS scheduling app created for the TikTok Hackathon.',
+        role: 'Designed and developed the scheduling app.',
+        stack: ['SwiftUI', 'EventKit'],
+        outcome: 'Integrated Apple Calendar events and built day, week, and month views.',
+        details: 'EventKit connects the scheduling interface with Apple Calendar so users can view and manage their events in the app.',
+        links: [{ href: 'https://devpost.com/software/schedulesmart', label: 'View ScheduleSmart on Devpost' }],
+    },
 ];
