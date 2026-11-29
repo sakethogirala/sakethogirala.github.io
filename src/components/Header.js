@@ -1,22 +1,16 @@
 import React from 'react';
 import { profile } from '../data/profile';
+import { portfolioFocus } from '../data/focus';
 
 function Header() {
     return (
-        <header className="bg-gradient text-white d-flex justify-content-center align-items-center vh-100 text-center">
-            <div id="header">
-                <img src={profile.portrait} alt={profile.name} className="rounded-circle mb-4" width="300" />
-                <div className="name-box">
-                    <h1 className="typing-effect">{profile.name}</h1>
-                    <p id="occupation" className="h2 font-weight-semibold">{profile.headline}</p>
-                    <div className="mt-4">
-                        <a href="#about" className="btn btn-primary m-2">Learn More</a>
-                        <a href="#classes" className="btn btn-primary m-2">Classes Taken</a>
-                        <a href="#workexp" className="btn btn-primary m-2">Work Experience</a>
-                        <a href="#portfolio" className="btn btn-primary m-2">Portfolio</a>
-                        <a href="#resume" className="btn btn-primary m-2">Resume</a>
-                        <a href="#contact" className="btn btn-primary m-2">Contact</a>
-                    </div>
+        <header id="header" className="portfolio-hero" aria-labelledby="hero-title">
+            <div className="hero-inner">
+                <img className="hero-portrait" src={profile.portrait} alt="" />
+                <div className="hero-copy">
+                    <h1 id="hero-title">{profile.name}</h1>
+                    <p>{portfolioFocus}</p>
+                    <a className="hero-action" href="#portfolio">View selected work <span aria-hidden="true">↓</span></a>
                 </div>
             </div>
         </header>

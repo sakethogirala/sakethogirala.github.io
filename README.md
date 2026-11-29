@@ -17,10 +17,9 @@ titles or copy. `src/data/focus.js` holds the focus statement and skill groups.
 | `--radius-*` | Panels, hero, and actions |
 | `--duration-*`, `--ease-*` | Control transitions and the existing hero animation |
 
-The layout uses 768px for compact sections and 1024px for desktop content
-and legacy sidebar spacing. CSS media queries in `src/style.css` use literal
-values because CSS custom properties are unavailable in media features.
-The interactive sidebar in `src/App.js` uses a 768px cutoff.
+The layout uses 768px for compact sections and the two-column hero, and 1024px
+for desktop navigation. The stylesheets use literal breakpoint values because
+CSS custom properties are unavailable in media features.
 
 ## Production deployment
 
