@@ -20,3 +20,16 @@ titles or copy. `src/data/focus.js` holds the focus statement and skill groups.
 The layout uses 768px for compact sections and the two-column hero, and 1024px
 for desktop navigation. The stylesheets use literal breakpoint values because
 CSS custom properties are unavailable in media features.
+
+## Production deployment
+
+Open a pull request against `main` and wait for the **Portfolio build** check.
+It installs the locked dependencies, runs the test command, and compiles the
+production site. Once Pages uses GitHub Actions as its source, merges into
+`main` publish the build automatically. The **Portfolio** workflow can also be
+run manually from `main`.
+
+For the production cutover, select **GitHub Actions** under **Settings → Pages →
+Build and deployment** and run **Portfolio** from `main`. Verify the deployment
+and live asset URLs before removing the legacy `master` deployment permission.
+To revert a release, merge a revert pull request into `main`.
