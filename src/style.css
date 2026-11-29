@@ -120,6 +120,78 @@ footer {
   box-sizing: border-box; /* Includes padding and border in the element's total width and height */
 }
 
+.content-wrapper {
+  display: flex;
+  align-items: start; /* Aligns items at their start, helps manage different content heights */
+  justify-content: space-between; /* Maintains space between items */
+  text-align: left;
+  flex-direction: row; /* Ensures side-by-side layout on larger screens */
+}
+
+.content-wrapper {
+  display: flex;
+  align-items: start; /* Aligns items at their start, helps manage different content heights */
+  justify-content: space-between; /* Maintains space between items */
+  text-align: left;
+  flex-direction: row; /* Ensures side-by-side layout on larger screens */
+}
+
+.about-image, .about-text {
+  flex: 1; /* Ensures both take equal space on larger screens */
+  max-width: 50%; /* Limits width to half of the container for both */
+}
+
+.about-image {
+  flex: 1;
+  max-width: 50%;
+  display: flex; /* Enables flexbox properties within the container */
+  align-items: center; /* Centers the image vertically */
+  justify-content: center; /* Centers the image horizontally */
+  margin-bottom: var(--space-2); /* Adjusted as necessary */
+}
+
+.about-image img {
+  width: 70%; /* Adjust width as necessary */
+  height: auto; /* Adjust height automatically to maintain aspect ratio */
+  border-radius: var(--radius-panel); /* Optional rounded corners */
+  object-fit: cover; /* Ensures the image covers the area without stretching */
+}
+
+/* Adjusts for smaller screens to stack the image and text vertically */
+@media (max-width: 768px) {
+  .content-wrapper {
+    flex-direction: column; /* Stacks the image and text vertically */
+  }
+
+  .about-image, .about-text {
+    max-width: 100%; /* Allows each to take the full width in a stacked layout */
+  }
+
+  .about-image {
+    order: 2; /* Places the image below the text on smaller screens */
+  }
+
+  .about-text {
+    order: 1; /* Places the text above the image on smaller screens */
+  }
+}
+
+@media (min-width: 1024px) { /* For desktop screens */
+  .about-image img {
+    max-width: 70%; /* Smaller than on mobile to keep balance with text */
+    justify-content: center;
+  }
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Vertically centers text in the box if less content */
+  padding: var(--space-6);
+  border-radius: var(--radius-panel); /* Optional rounded corners */
+  box-sizing: border-box; /* Includes padding and border in the element's total width and height */
+}
+
 /* Resume */
 #resumeFrame {
   width: 80%; /* Reduce the width to 70% of its container */
