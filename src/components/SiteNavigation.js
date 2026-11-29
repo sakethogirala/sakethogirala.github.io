@@ -5,7 +5,7 @@ import { FaMoon, FaSun } from 'react-icons/fa';
 const links = [
     ['header', 'Home'],
     ['about', 'About'],
-    ['classes', 'Classes'],
+    ['classes', 'Focus'],
     ['workexp', 'Experience'],
     ['portfolio', 'Projects'],
     ['resume', 'Résumé'],

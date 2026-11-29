@@ -10,12 +10,6 @@ section {
   padding: var(--space-6);
 }
 
-section#workexp article {
-  border: 1px solid var(--color-border);
-  padding: var(--space-4);
-  margin-bottom: var(--space-6);
-}
-
 footer {
   background-color: var(--surface-inverse);
   color: var(--color-inverse);
@@ -125,111 +119,6 @@ footer {
   border-radius: var(--radius-panel); /* Optional rounded corners */
   box-sizing: border-box; /* Includes padding and border in the element's total width and height */
 }
-
-/* Classes */
-
-.full-name {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background-color: var(--surface-overlay-light);
-  color: var(--color-muted-ink);
-  text-align: center;
-  height: 0; /* Start with zero height */
-  overflow: hidden; /* Keep content hidden */
-  transition: height var(--duration-transition) var(--ease-transition), padding var(--duration-transition) var(--ease-transition);
-  padding: 0 var(--space-2); /* Initial padding */
-}
-
-.class-item:hover .full-name {
-  height: 50px; /* Expand to show full name */
-  
-}
-
-.class-item:hover {
-  height: 80px; /* Increases the height of the grid item on hover */
-}
-
-.classes-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  grid-gap: var(--space-6);
-  padding: var(--space-6);
-}
-
-.class-item {
-  border: 1px solid var(--color-border-strong);
-  padding: var(--space-2);
-  background-color: var(--surface-paper);
-  transition: all var(--duration-transition) var(--ease-transition);
-  border-radius: var(--radius-panel);
-  height: 40px; /* Fixed initial height */
-  overflow: hidden; /* Hide overflowing content initially */
-  position: relative; /* Allows absolute positioning of the full name */
-}
-
-@media (max-width: 768px) {
-  .classes-grid {
-      grid-template-columns: repeat(2, 1fr); /* Adjust to 2 columns on smaller screens */
-      grid-gap: var(--space-2);
-  }
-}
-
-#classes .link-primary {
-  color: var(--color-ink) !important; /* Bootstrap's default primary blue color */
-  text-decoration: underline var(--color-ink); /* Adds underline to emphasize interactivity */
-  transition: color var(--duration-transition) var(--ease-transition); /* Smooth color transition for hover effects */
-}
-
-#classes .link-primary:hover {
-  color: var(--color-ink) !important; /* Darker shade of blue on hover for better visibility and effect */
-  text-decoration: none var(--color-ink); /* Removes underline on hover for a clean hover effect */
-}
-
-/* Work experience */
-
-.company-logo {
-  /* height: 216px;
-  width: auto; */
-  border-radius: var(--radius-panel);
-  margin-bottom: var(--space-6);
-  width: 100%; /* Set to 100% to make it responsive */
-  max-width: 200px; /* Adjust this value to match the Bosch image size */
-  height: auto; /* Maintain aspect ratio */
-}
-
-.text-details {
-  display: flex;
-  flex-direction: column;
-  text-align: center;
-}
-
-.additional-info {
-  padding-top: var(--space-1);
-  list-style: square;
-}
-
-.additional-info li {
-  text-align: left;
-  margin-bottom: var(--space-2);
-}
-
-.flex {
-  display: flex;
-  flex-direction: row; /* Default to row for larger screens */
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-5);
-}
-
-@media (max-width: 768px) {
-  .flex {
-    flex-direction: column; /* Stack vertically on smaller screens */
-    align-items: center; /* Center align the items */
-  }
-}
-
 
 /* Resume */
 #resumeFrame {

@@ -7,7 +7,8 @@ export const experience = [
         id: "neuroprop-2024",
         role: "AI/ML Software Engineer Intern",
         organization: "Neuroprop",
-        period: "June 2024 to Present",
+        period: "Began June 2024",
+        outcome: "Built a system that analyzes real estate investment opportunities for lenders.",
         logo: {
             src: Neuroprop,
             alt: "NeuroProp"
@@ -23,7 +24,8 @@ export const experience = [
         id: "bosch-2023",
         role: "Software Engineer Intern",
         organization: "Robert Bosch",
-        period: "May 2023 to Aug. 2023",
+        period: "May to August 2023",
+        outcome: "Automated parking ECU configuration updates, reducing the process from two hours to five minutes.",
         logo: {
             src: Bosch,
             alt: "Bosch"
@@ -39,7 +41,8 @@ export const experience = [
         id: "bosch-2022",
         role: "Software Engineer Intern",
         organization: "Robert Bosch",
-        period: "May 2022 to Aug. 2022",
+        period: "May to August 2022",
+        outcome: "Modeled vehicle lighting in Simulink and documented more than 40 customer requirements.",
         logo: {
             src: Bosch,
             alt: "Bosch"
@@ -54,7 +57,8 @@ export const experience = [
         id: "stem1-2021",
         role: "Coding Instructor",
         organization: "STEM1",
-        period: "June 2021 to Nov. 2021",
+        period: "June to November 2021",
+        outcome: "Designed a programming curriculum and mentored more than 30 students.",
         logo: {
             src: Stem,
             alt: "Stem"
