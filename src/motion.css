@@ -68,12 +68,6 @@
   html {
     scroll-behavior: auto !important;
   }
-
-  .btn.btn-primary,
-  .btn.btn-primary:is(:hover, :focus, :active) {
-    transition: none;
-    transform: none;
-  }
 }
 
 @keyframes section-reveal {

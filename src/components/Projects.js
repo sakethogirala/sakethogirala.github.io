@@ -174,7 +174,7 @@ function ProjectFacts({ project: { role, stack, outcome } }) {
 function ProjectMedia({ media }) {
     return (
         <figure className="project-media">
-            <video controls playsInline preload="metadata" aria-label={media.label} src={media.src} />
+            <video controls playsInline preload="none" poster={media.poster} aria-label={media.label} src={media.src} />
             <figcaption>{media.description}</figcaption>
         </figure>
     );
