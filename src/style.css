@@ -1,13 +1,8 @@
 @import './tokens.css';
+@import './shell.css';
 
 body {
   font-family: var(--font-body) !important;
-}
-
-header {
-  background-color: var(--surface-subtle);
-  padding: var(--space-6);
-  text-align: center;
 }
 
 section {
@@ -38,42 +33,6 @@ footer {
 }
 
 
-/* need p occupation to be black */
-h1 {
-  color: var(--color-inverse);
-}
-
-/* need p occupation to be black */
-#header p {
-  color: var(--color-inverse);
-}
-
-#header {
-  background-image: url('./assets/annarbor.jpeg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  width: 100%;
-  height: 100vh; 
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column; 
-  border-radius: 0; 
-  clip-path: none;
-  border-radius: var(--radius-hero);
-}
-
-
-.name-box {
-  background-color: var(--surface-overlay-dark);
-  padding: var(--space-6);
-  border-radius: var(--radius-panel);
-  display: block;
-  width: 100%; 
-  box-sizing: border-box;
-}
-
 .btn.btn-primary {
   background-color: var(--surface-action); /* Subtle gray, you can change this to any color you prefer */
   border: none; /* Removing the default border */
@@ -99,20 +58,6 @@ h1 {
 #footer {
   background-color: var(--surface-subtle);
   color: var(--color-ink);
-}
-
-/* About me */
-.main-content {
-  margin-left: 300px; /* Adjust this value based on your sidebar width */
-  padding: var(--space-6); /* Provides spacing around the text */
-}
-
-/* Ensure that the layout adjusts on smaller screens */
-@media (max-width: 768px) {
-  .main-content {
-    margin-left: 0; /* Removes margin on smaller devices where the sidebar might be hidden or overlaid */
-    padding: var(--space-6);
-  }
 }
 
 .content-wrapper {
@@ -386,64 +331,6 @@ h1 {
 }
 
 
-:root {
-  --sidebar-width: 300px; /* Adjust based on your actual sidebar width */
-}
-
-body {
-  margin: 0;
-  padding: 0;
-  font-family: var(--font-body);
-  overflow-x: hidden; /* Prevents horizontal scroll */
-}
-
-.main-content {
-  margin-left: var(--sidebar-width);
-  padding: var(--space-6);
-  transition: margin-left var(--duration-transition) var(--ease-transition); /* Smooth transition for margin changes */
-}
-
-/* Responsive settings */
-@media (max-width: 1024px) {
-  :root {
-    --sidebar-width: 0; /* Sidebar is likely hidden or overlaid */
-  }
-
-  .main-content {
-    margin-left: 0; /* No margin when sidebar is toggled or on smaller devices */
-    padding: var(--space-4);
-  }
-}
-
-.sidebar {
-  position: fixed;
-  left: 0;
-  top: 0;
-  width: 60px;
-  height: 100vh;
-  z-index: 9999;  /* Use a very high value for testing */
-  background: var(--color-ink);
-  color: var(--color-inverse);
-  transition: left var(--duration-transition) var(--ease-transition);
-}
-
-/* Ensure that no element accidentally covers the sidebar */
-body, html {
-  z-index: 0; /* Standard value for base elements */
-  overflow-x: hidden; /* Prevents horizontal scrolling */
-}
-
-/* Double-check specific items */
-.classes-grid {
-  z-index: 1; /* Ensure it is much lower than the sidebar */
-}
-
-@media (max-width: 1024px) {
-  .sidebar {
-    width: 0; /* Fully hide sidebar */
-  }
-}
-
 .content-wrapper {
   display: flex;
   flex-direction: row; /* Ensures side-by-side layout on larger screens */
@@ -479,40 +366,6 @@ body, html {
   }
 }
 
-.typing-effect {
-  font-size: var(--font-size-display);
-  font-weight: var(--font-weight-display);
-  color: var(--color-inverse);
-  overflow: hidden;
-  white-space: nowrap;
-  border-right: 3px solid white;
-  width: 0; /* Start hidden */
-  margin: 0 auto; /* Ensure it's centered */
-  animation: typing var(--duration-typing) steps(20, end) forwards, blink var(--duration-caret) step-end infinite;
-  display: inline-block; /* Keeps text inline for typing effect */
-  text-align: center; /* Ensures proper alignment */
+body, html {
+  overflow-x: clip;
 }
-
-@keyframes typing {
-  from {
-      width: 0; /* Start with no text */
-  }
-  to {
-      width: 100%; /* Reveal full text */
-  }
-}
-
-@keyframes blink {
-  from {
-      border-color: transparent;
-  }
-  to {
-      border-color: var(--color-inverse);
-  }
-}
-
-/* Optional styling for header to ensure proper centering */
-#header {
-  text-align: center;
-}
-

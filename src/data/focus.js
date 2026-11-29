@@ -50,3 +50,5 @@ export const skillGroups = [
         ]
     }
 ];
+
+export const portfolioFocus = "I explore how machine learning and hand gestures can make everyday computer interactions more accessible.";
