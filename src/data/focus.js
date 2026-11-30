@@ -1,71 +1,23 @@
 export const handGestureFocus = "Currently, I am engrossed in a cutting-edge machine learning project. This project focuses on analyzing specific hand signals to trigger computer shortcuts, aiming to streamline user interactions and enhance accessibility. This initiative not only underscores my commitment to leveraging AI for practical innovations but also highlights my dedication to pushing the boundaries of user-centric technology.";
 
-export const skillGroups = [
-    {
-        title: "Programming Languages",
-        items: [
-            "C++",
-            "Python",
-            "Java",
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "SQL",
-            "MATLAB",
-            "R",
-            "C#",
-            "Assembly",
-            "Julia",
-            "Swift",
-            "SwiftUI"
-        ]
-    },
-    {
-        title: "Tools and Technologies",
-        items: [
-            "Git",
-            "GitHub",
-            "AWS",
-            "Google Cloud",
-            "SQL",
-            "EventKit",
-            "OpenCV",
-            "TensorFlow",
-            "Jupyter Notebook"
-        ]
-    },
-    {
-        title: "Frameworks and Libraries",
-        items: [
-            "React",
-            "Node.js",
-            "Flask",
-            "Django",
-            "PyTorch",
-            "NumPy",
-            "Bootstrap",
-            "Tailwind CSS",
-            "Chakra UI",
-            "Material-UI"
-        ]
-    }
-];
-
 export const portfolioFocus = "I explore how machine learning and hand gestures can make everyday computer interactions more accessible.";
 
 export const focusAreas = [
     {
         id: 'web-systems',
+        skills: 'React, Flask, SQL',
         title: 'Web systems',
         description: 'Build interfaces, APIs, and data models that connect people with the information they need.',
     },
     {
         id: 'applied-machine-learning',
+        skills: 'Python, data analysis, unsupervised learning',
         title: 'Applied machine learning',
         description: 'Explore how models can support practical decisions and recognize gestures for accessible computer interactions.',
     },
     {
         id: 'software-fundamentals',
+        skills: 'Data structures, search indexing, Simulink',
         title: 'Software fundamentals',
         description: 'Use algorithms and systems modeling to solve problems in search, automation, and vehicle software.',
     },
