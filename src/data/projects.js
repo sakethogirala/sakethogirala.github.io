@@ -1,3 +1,5 @@
+import asteroidPoster from '../assets/asteroid-game-poster.jpg';
+import searchEnginePoster from '../assets/search-engine-poster.jpg';
 import asteroidVideo from '../assets/Asteroid.mp4';
 import searchEngineVideo from '../assets/search.mp4';
 
@@ -31,7 +33,7 @@ export const projects = [
         stack: ['JavaScript', 'jQuery'],
         outcome: 'Implemented difficulty levels with different spawn rates and a scoreboard based on survival time.',
         details: 'Asteroids spawn at random and move at one of three speeds. The player earns 40 points for every half-second they survive.',
-        media: { src: asteroidVideo, label: 'Asteroid Game gameplay', description: 'Gameplay demo of the spacecraft avoiding asteroids.' },
+        media: { src: asteroidVideo, poster: asteroidPoster, label: 'Asteroid Game gameplay', description: 'Gameplay demo of the spacecraft avoiding asteroids.' },
     },
     {
         id: 'search-engine',
@@ -42,7 +44,7 @@ export const projects = [
         stack: ['Flask', 'SQL', 'JavaScript', 'HTML', 'CSS'],
         outcome: 'Delivered a searchable index and a REST API for submitting documents and retrieving results.',
         details: 'SQL stores the indexed data. The Flask API exposes indexing and query operations, and the browser interface displays the results.',
-        media: { src: searchEngineVideo, label: 'Search Engine demonstration', description: 'Demo of submitting a query and viewing search results.' },
+        media: { src: searchEngineVideo, poster: searchEnginePoster, label: 'Search Engine demonstration', description: 'Demo of submitting a query and viewing search results.' },
     },
     {
         id: 'hand-gestures',

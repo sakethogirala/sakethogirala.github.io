@@ -9,7 +9,7 @@ function Header() {
         <header id="header" className="portfolio-hero" aria-labelledby="hero-title">
             <div className="hero-inner">
                 <div className="hero-art" data-night-sky={nightSky}>
-                    <img className="hero-portrait" src={profile.portrait} alt="" />
+                    <img className="hero-portrait" src={profile.portrait} alt="" width="919" height="956" />
                 </div>
                 <div className="hero-copy">
                     <h1 id="hero-title">{profile.name}</h1>

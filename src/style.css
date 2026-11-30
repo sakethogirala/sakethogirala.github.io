@@ -10,151 +10,46 @@ section {
   padding: var(--space-6);
 }
 
-footer {
-  background-color: var(--surface-inverse);
-  color: var(--color-inverse);
-  text-align: center;
-  padding: var(--space-2);
-  position: relative;
-  bottom: 0;
-  width: 100%;
-}
-
-
-.btn.btn-primary {
-  background-color: var(--surface-action); /* Subtle gray, you can change this to any color you prefer */
-  border: none; /* Removing the default border */
-  color: var(--color-inverse); /* Text color */
-  padding: var(--space-3) var(--space-7); /* More padding for a better touch area */
-  font-size: var(--font-size-control); /* Slightly larger text */
-  border-radius: var(--radius-action); /* Rounded borders for a modern look */
-  box-shadow: var(--shadow-action); /* Soft shadow for 3D effect */
-  transition: transform var(--duration-transition) ease-out, background-color var(--duration-transition) ease; /* Smooth transition for hover effects */
-}
-
-.btn.btn-primary:hover, .btn.btn-primary:focus {
-  transform: translateY(-3px); /* Slight raise */
-  background-color: var(--surface-action-hover); /* Slightly lighter on hover */
-  box-shadow: var(--shadow-action-hover); /* Larger shadow on hover for popping effect */
-}
-
-.btn.btn-primary:active {
-  transform: translateY(-1px); /* Mimicking the button being pressed down */
-  box-shadow: var(--shadow-action-active); /* Smaller shadow to mimic the button being pressed */
-}
-
 #footer {
-  background-color: var(--surface-subtle);
+  background: var(--surface-subtle);
   color: var(--color-ink);
 }
 
-.content-wrapper {
-  display: flex;
-  align-items: start; /* Aligns items at their start, helps manage different content heights */
-  justify-content: space-between; /* Maintains space between items */
-  text-align: left;
-  flex-direction: row; /* Ensures side-by-side layout on larger screens */
+.chakra-ui-dark #footer {
+  background: var(--chakra-colors-gray-800);
+  color: var(--color-inverse);
 }
 
 .content-wrapper {
-  display: flex;
-  align-items: start; /* Aligns items at their start, helps manage different content heights */
-  justify-content: space-between; /* Maintains space between items */
-  text-align: left;
-  flex-direction: row; /* Ensures side-by-side layout on larger screens */
-}
-
-.about-image, .about-text {
-  flex: 1; /* Ensures both take equal space on larger screens */
-  max-width: 50%; /* Limits width to half of the container for both */
+  display: grid;
+  gap: var(--space-6);
 }
 
 .about-image {
-  flex: 1;
-  max-width: 50%;
-  display: flex; /* Enables flexbox properties within the container */
-  align-items: center; /* Centers the image vertically */
-  justify-content: center; /* Centers the image horizontally */
-  margin-bottom: var(--space-2); /* Adjusted as necessary */
+  display: flex;
+  justify-content: center;
+  order: 1;
 }
 
 .about-image img {
-  width: 70%; /* Adjust width as necessary */
-  height: auto; /* Adjust height automatically to maintain aspect ratio */
-  border-radius: var(--radius-panel); /* Optional rounded corners */
-  object-fit: cover; /* Ensures the image covers the area without stretching */
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-panel);
 }
 
-/* Adjusts for smaller screens to stack the image and text vertically */
-@media (max-width: 768px) {
+@media (min-width: 769px) {
   .content-wrapper {
-    flex-direction: column; /* Stacks the image and text vertically */
-  }
-
-  .about-image, .about-text {
-    max-width: 100%; /* Allows each to take the full width in a stacked layout */
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .about-image {
-    order: 2; /* Places the image below the text on smaller screens */
-  }
-
-  .about-text {
-    order: 1; /* Places the text above the image on smaller screens */
+    align-self: start;
+    order: 0;
   }
 }
 
-@media (min-width: 1024px) { /* For desktop screens */
+@media (min-width: 1024px) {
   .about-image img {
-    max-width: 70%; /* Smaller than on mobile to keep balance with text */
-    justify-content: center;
+    width: 70%;
   }
-}
-
-.about-text {
-  display: flex;
-  flex-direction: column;
-  justify-content: center; /* Vertically centers text in the box if less content */
-  padding: var(--space-6);
-  border-radius: var(--radius-panel); /* Optional rounded corners */
-  box-sizing: border-box; /* Includes padding and border in the element's total width and height */
-}
-
-.content-wrapper {
-  display: flex;
-  flex-direction: row; /* Ensures side-by-side layout on larger screens */
-  justify-content: space-between; /* Space between the content items */
-  align-items: start; /* Align items at the start */
-}
-
-.about-image, .about-text {
-  flex: 1;
-  max-width: 50%; /* Each takes up to half of the container */
-}
-
-.about-image {
-  display: flex;
-  justify-content: center; /* Center horizontally */
-  align-items: center; /* Center vertically */
-}
-
-.about-image img {
-  width: 100%; /* Full width of its container */
-  height: auto; /* Maintain aspect ratio */
-  border-radius: var(--radius-panel);
-  object-fit: cover;
-}
-
-@media (max-width: 768px) {
-  .content-wrapper {
-    flex-direction: column;
-  }
-
-  .about-image, .about-text {
-    max-width: 100%; /* Full width on smaller screens */
-  }
-}
-
-body, html {
-  overflow-x: clip;
 }
